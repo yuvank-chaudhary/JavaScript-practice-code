@@ -3,10 +3,7 @@ age = Number.parseInt(age);
 console.log(typeof (age));
 console.log(`your are ${age} Year old`);
 
-
-
 console.log("you can",age > 18? "drive":"not drive");
-
 
 // if , if-else , else if.................
 

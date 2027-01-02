@@ -22,7 +22,7 @@ if(num % 2 == 0 && num % 3 == 0){
 }else if(num % 2 !== 0 && num % 3 == 0){
     console.log("Number is divisible by 3 only");
 }else{
-    console.log("Number is not divisible by both 2 and 3");
+    console.log("Number is divisible by neither 2 nor 3");
 }
 
 //Check whether a number is positive, negative or zero.
@@ -55,11 +55,11 @@ if(check_num % 3 == 0 && check_num % 5 == 0){
 }else if(check_num % 3 !== 0 && check_num % 5 == 0){
     console.log("Number is divisible by 5 only");
 }else{
-    console.log("Number is not divisible by both 3 and 5");
+    console.log("Number is divisible by neither 3 nor 5");
 }
 
 //Take marks (0 to 100) and print a grade. Show "Invalid marks" for anything outside that range.
-let marks = Number("Enter your marks :");
+let marks = Number(prompt("Enter your marks :"));
 switch(true){
     case marks > 100:
         console.log("invalid Marks");
@@ -88,9 +88,9 @@ let side_1 = Number("Enter length of first side fo triangle :");
 let side_2 = Number("Enter length of Second side fo triangle :");
 let side_3 = Number("Enter length of Third side fo triangle :");
 
-if(side_1 === side_2 === side_3){
+if(side_1 === side_2 &&  side_2 === side_3){
     console.log("Equilateral Triangle");
-}else if(side_1 === side_2 !== side_3 || side_1 !== side_2 === side_3 || side_2 !== side_1 === side_3){
+}else if((side_1 === side_2 && side_2!== side_3 )|| (side_1 !== side_2 && side_2 === side_3) ||( side_2 !== side_1 && side_1 === side_3)){
     console.log("Isosceles Triangle");
 }else{
     console.log("Scalene Triangle");
